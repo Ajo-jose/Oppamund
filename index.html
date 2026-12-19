@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ഒപ്പമുണ്ട് - Oppamund</title>
+<meta name="description" content="Elderly care in Kottayam: hospital pickup, standby, medicines and same-day gift and grocery delivery. WhatsApp +91 98477 19839.">
+<link rel="icon" href="/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+a{color:#1E5AA8}
+section[id]{scroll-margin-top:96px}
+.hero{background:#EAF3FC url(/images/banner.jpg) center 28% / cover no-repeat}
+@media (min-width:821px){.hero-h span{white-space:nowrap}}
+@media (max-width:820px){.hero-scrim{background:rgba(234,243,252,0.92) !important}}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:#25D366;color:#0B2A4A;font-weight:700;font-size:18px;text-decoration:none}
+.wa:hover{background:#1FBF5B;color:#0B2A4A}
+.call{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;border:2px solid #1E5AA8;background:#fff;color:#1E5AA8;font-weight:700;font-size:18px;text-decoration:none}
+.call:hover{background:#EAF3FC;color:#0B2A4A}
+.nav a{color:#0B2A4A;text-decoration:none;font-weight:500;padding:12px 4px}
+.nav a:hover{color:#1E5AA8}
+.mi:hover{background:#EAF3FC}
+.ft a{color:#E3EEFA;text-decoration:none}
+.ft a:hover{color:#fff;text-decoration:underline}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+details[open] .chev{transform:rotate(180deg)}
+a:focus-visible,summary:focus-visible{outline:3px solid #E8A33D;outline-offset:3px}
+
+.lb{min-height:44px;padding:0 18px;border:0;border-radius:999px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;background:transparent;color:#0B2A4A}
+.lb[aria-pressed="true"]{background:#1E5AA8;color:#fff}
+#menuPanel:not([hidden]){display:flex}
+</style>
+</head>
+<body>
+
+<div style="width:100%;display:flex;flex-direction:column;background:#fff;color:#0B2A4A;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:18px;line-height:1.7">
+
+<!-- Header -->
+<header style="position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #D6E4F3;box-shadow:0 2px 12px rgba(11,42,74,0.06)">
+<div style="position:relative;max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="/" aria-label="Oppamund ഒപ്പമുണ്ട്" style="display:flex;align-items:center;text-decoration:none"><img src="/images/logo.png" alt="Oppamund ഒപ്പമുണ്ട്" style="display:block;height:54px;width:auto"></a>
+<nav class="nav" aria-label="പ്രധാന മെനു" data-k-aria-label="navAria" style="display:flex;flex-wrap:wrap;gap:12px 28px;font-size:17px">
+<a href="#services"><span data-k="navServices">സേവനങ്ങൾ</span></a>
+<a href="#pricing"><span data-k="navPricing">നിരക്കുകൾ</span></a>
+</nav>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><div role="group" aria-label="ഭാഷ / Language" style="display:flex;border:2px solid #1E5AA8;border-radius:999px;padding:2px;background:#fff"><button type="button" class="lb" data-lang="ml" aria-pressed="true">മലയാളം</button><button type="button" class="lb" data-lang="en" aria-pressed="false">English</button></div><a class="wa" href="https://wa.me/919847719839" data-track="header-whatsapp" style="min-height:52px;font-size:17px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+<span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span>
+</a>
+<button type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel" aria-label="മെനു" data-k-aria-label="menuLabel" style="width:52px;height:52px;border-radius:50%;border:2px solid #1E5AA8;background:#fff;color:#1E5AA8;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0"><svg id="icOpen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg id="icClose" style="display:none" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+</div>
+<div id="menuPanel" hidden style="position:absolute;right:32px;top:calc(100% - 4px);width:300px;max-width:calc(100% - 64px);background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:8px;box-shadow:0 16px 40px rgba(11,42,74,0.18);flex-direction:column;gap:2px"><a class="mi" href="#how" style="display:flex;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;color:#0B2A4A;text-decoration:none;font-weight:600;font-size:19px"><span data-k="navHow">എങ്ങനെ പ്രവർത്തിക്കുന്നു</span></a><a class="mi" href="#about" style="display:flex;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;color:#0B2A4A;text-decoration:none;font-weight:600;font-size:19px"><span data-k="navAbout">ഞങ്ങളെക്കുറിച്ച്</span></a><a class="mi" href="#contact" style="display:flex;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;color:#0B2A4A;text-decoration:none;font-weight:600;font-size:19px"><span data-k="navContact">ബന്ധപ്പെടുക</span></a></div>
+</div>
+</header>
+
+<!-- Hero -->
+<section class="hero" style="position:relative;padding:72px 0 88px;min-height:660px;display:flex;align-items:center">
+<div class="hero-scrim" style="position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(90deg,rgba(234,243,252,0.97) 0%,rgba(234,243,252,0.9) 50%,rgba(234,243,252,0) 64%)"></div>
+<div style="position:relative;width:100%;max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:0 1 680px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<h1 class="hero-h" style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:clamp(26px,2.8vw,38px);line-height:1.4;font-weight:700;color:#0B2A4A"><span style="display:block"><span data-k="heroL1">നിങ്ങൾ ദൂരെയാണെങ്കിലും,</span></span><span style="display:block"><span data-k="heroL2">ഞങ്ങൾ അവർക്കൊപ്പമുണ്ട്.</span></span></h1>
+<p style="margin:0;font-size:20px;color:#274560;max-width:560px"><span data-k="heroSub">കോട്ടയത്തുള്ള അച്ഛനും അമ്മയ്ക്കും ആശുപത്രി യാത്ര, മരുന്ന്, വീട്ടുസാധനങ്ങൾ — എല്ലാത്തിനും ഒരാൾ കൂടെ ഉണ്ടാകും.</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a class="wa" href="https://wa.me/919847719839" data-track="hero-whatsapp">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+<span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span>
+</a>
+<a class="call" href="tel:+919847719839" data-track="hero-call">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+<span data-k="call">വിളിക്കൂ</span>
+</a>
+</div>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:17px;color:#274560">
+<li style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-k="transparent">സുതാര്യമായ നിരക്ക്</span></li>
+<li style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-k="sameDay">അതേ ദിവസം ഡെലിവറി</span></li>
+<li style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-k="informs">കുടുംബത്തെ അറിയിക്കുന്നു</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Emotional message -->
+<section style="background:#fff;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;align-items:center;gap:56px">
+<div style="flex:1 1 420px;min-width:0">
+<img src="/images/house.jpg" alt="വീടിന്റെ മുറ്റത്തുകൂടി അച്ഛന്റെ കൈ പിടിച്ച് നടക്കുന്ന മകൾ" data-k-alt="heroAlt" style="display:block;width:100%;aspect-ratio:3 / 2;object-fit:cover;object-position:45% 50%;border-radius:28px">
+</div>
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:38px;line-height:1.45;font-weight:700"><span data-k="emoTitle">ദൂരെയാണെങ്കിലും, അച്ഛനും അമ്മയും തനിച്ചല്ല</span></h2>
+<p style="margin:0;color:#274560"><span data-k="emoP1">ഗൾഫിലോ വിദേശത്തോ മറ്റൊരു നഗരത്തിലോ ആയിരിക്കും നിങ്ങൾ. ആശുപത്രിയിൽ പോകേണ്ട ദിവസം അവരുടെ കൂടെ ആരുണ്ടാകും എന്ന ചിന്ത മനസ്സിൽ ഉണ്ടാകും.</span></p>
+<p style="margin:0;color:#274560"><span data-k="emoP2">ആ ചിന്ത ഞങ്ങൾ ഏറ്റെടുക്കുന്നു. ഞങ്ങൾ കൂടെ പോകും, കൂടെ നിൽക്കും, എല്ലാം നിങ്ങളെ അപ്പപ്പോൾ അറിയിക്കും.</span></p>
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services" style="background:#EAF3FC;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:40px;line-height:1.4;font-weight:700"><span data-k="svcTitle">ഞങ്ങളുടെ സേവനങ്ങൾ</span></h2>
+<p style="margin:0;color:#274560"><span data-k="svcSub">ഓരോന്നിനും ഓരോ WhatsApp സന്ദേശം മതി.</span></p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+
+<article style="flex:1 1 340px;min-width:0;background:#fff;border:1px solid #D6E4F3;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><img src="/images/hospital-pickup.jpg" alt="ആശുപത്രി യാത്രയ്ക്ക് കാറിൽ കയറാൻ അമ്മയെ സഹായിക്കുന്ന ഒപ്പമുണ്ട് ജീവനക്കാരൻ" data-k-alt="alt1" style="display:block;width:calc(100% + 64px);height:210px;margin:-32px -32px 8px;object-fit:cover;border-radius:23px 23px 0 0">
+<span style="width:56px;height:56px;border-radius:16px;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:23px;line-height:1.5;font-weight:700"><span data-k="c1">ആശുപത്രിയിലേക്ക് കൊണ്ടുപോകലും തിരികെ എത്തിക്കലും</span></h3>
+<p style="margin:0;color:#274560;flex:1"><span data-k="c1d">വീട്ടിൽ നിന്ന് ആശുപത്രിയിലേക്ക്, തിരികെ വീട്ടിലേക്ക് — ശ്രദ്ധയോടെ.</span></p>
+<a href="https://wa.me/919847719839" data-track="card-hospital-pickup" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:700;color:#1E5AA8;text-decoration:none"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</article>
+
+<article style="flex:1 1 340px;min-width:0;background:#fff;border:1px solid #D6E4F3;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><img src="/images/hospital-standby.jpg" alt="ആശുപത്രിയിൽ വീൽചെയറിലിരിക്കുന്ന അച്ഛന് ചായ നൽകുന്ന ജീവനക്കാരൻ" data-k-alt="alt2" style="display:block;width:calc(100% + 64px);height:210px;margin:-32px -32px 8px;object-fit:cover;border-radius:23px 23px 0 0">
+<span style="width:56px;height:56px;border-radius:16px;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:23px;line-height:1.5;font-weight:700"><span data-k="c2">ആശുപത്രിയിൽ കൂടെ നിൽക്കൽ</span></h3>
+<p style="margin:0;color:#274560;flex:1"><span data-k="c2d">രജിസ്ട്രേഷൻ, ക്യൂ, ഡോക്ടറെ കാണൽ, ബില്ല്, ടെസ്റ്റുകൾ — എല്ലാത്തിനും കൂടെ.</span></p>
+<a href="https://wa.me/919847719839" data-track="card-hospital-standby" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:700;color:#1E5AA8;text-decoration:none"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</article>
+
+<article style="flex:1 1 340px;min-width:0;background:#fff;border:1px solid #D6E4F3;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><img src="/images/medicine.jpg" alt="മരുന്നും ആഴ്ചത്തെ പിൽ ബോക്സും അമ്മയ്ക്ക് കൈമാറുന്നു" data-k-alt="alt3" style="display:block;width:calc(100% + 64px);height:210px;margin:-32px -32px 8px;object-fit:cover;border-radius:23px 23px 0 0">
+<span style="width:56px;height:56px;border-radius:16px;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:23px;line-height:1.5;font-weight:700"><span data-k="c3">മരുന്ന് സഹായം</span></h3>
+<p style="margin:0;color:#274560;flex:1"><span data-k="c3d">കുറിപ്പടി അനുസരിച്ച് മരുന്ന് വാങ്ങി എത്തിക്കുന്നു, ക്രമത്തിൽ അടുക്കി വെക്കാനും സഹായിക്കുന്നു.</span></p>
+<a href="https://wa.me/919847719839" data-track="card-medicine" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:700;color:#1E5AA8;text-decoration:none"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</article>
+
+<article style="flex:1 1 340px;min-width:0;background:#fff;border:1px solid #D6E4F3;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><img src="/images/grocery.jpg" alt="പലചരക്ക് സാധനങ്ങളുടെ സഞ്ചി വീട്ടുപടിക്കൽ അച്ഛനും അമ്മയ്ക്കും കൈമാറുന്നു" data-k-alt="alt4" style="display:block;width:calc(100% + 64px);height:210px;margin:-32px -32px 8px;object-fit:cover;border-radius:23px 23px 0 0">
+<span style="width:56px;height:56px;border-radius:16px;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:23px;line-height:1.5;font-weight:700"><span data-k="c4">സമ്മാനവും പലചരക്കും</span></h3>
+<p style="margin:0;color:#274560;flex:1"><span data-k="c4d">ദൂരെയുള്ള നിങ്ങൾ ഓർഡർ ചെയ്യൂ. ഞങ്ങൾ വാങ്ങി, അതേ ദിവസം അവർക്ക് എത്തിക്കും.</span></p>
+<a href="https://wa.me/919847719839" data-track="card-gift-grocery" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:700;color:#1E5AA8;text-decoration:none"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</article>
+
+<article style="flex:1 1 340px;min-width:0;background:#0B2A4A;color:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><img src="/images/team.jpg" alt="ഒപ്പമുണ്ട് ടീം അംഗങ്ങൾ വെളുത്ത കാറിന് മുന്നിൽ" data-k-alt="alt5" style="display:block;width:calc(100% + 64px);height:210px;margin:-32px -32px 8px;object-fit:cover;object-position:50% 40%;border-radius:24px 24px 0 0">
+<span style="width:56px;height:56px;border-radius:16px;background:#E8A33D;color:#0B2A4A;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:23px;line-height:1.5;font-weight:700;color:#fff"><span data-k="c5">ഫുൾ ഡേ പാക്കേജ്</span></h3>
+<p style="margin:0;color:#DCE8F5;flex:1"><span data-k="c5d">ഒരാൾ ദിവസം മുഴുവൻ കൂടെ: പിക്കപ്പ്, ആശുപത്രിയിൽ കൂടെ നിൽക്കൽ, മരുന്ന്, തിരികെ ഡ്രോപ്പ്.</span></p>
+<a href="https://wa.me/919847719839" data-track="card-full-day" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;font-weight:700;color:#F6C56E;text-decoration:none"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- Pricing summary -->
+<section id="pricing" style="background:#fff;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:40px;line-height:1.4;font-weight:700"><span data-k="prTitle">വ്യക്തമായ നിരക്കുകൾ</span></h2>
+<p style="margin:0;color:#274560"><span data-k="prSub">ഒളിഞ്ഞിരിക്കുന്ന ചാർജുകൾ ഇല്ല. തുക മുൻകൂട്ടി WhatsApp-ൽ ഉറപ്പിക്കാം.</span></p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 320px;min-width:0;border:2px solid #1E5AA8;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:26px;line-height:1.5;font-weight:700"><span data-k="c5">ഫുൾ ഡേ പാക്കേജ്</span></h3>
+<p style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:38px;line-height:1.35;font-weight:700;color:#1E5AA8">₹1,200 <span style="font-size:22px;color:#0B2A4A"><span data-k="carCharge">+ കാർ ചാർജ്</span></span></p>
+<p style="margin:0;color:#274560;flex:1"><span data-k="fullDesc">കാർ ചാർജ് യഥാർത്ഥ തുകയാണ്, അധികമായി നൽകണം. തുക WhatsApp-ൽ മുൻകൂട്ടി ഉറപ്പിക്കും.</span></p>
+<a class="wa" href="https://wa.me/919847719839" data-track="pricing-full-day" style="align-self:flex-start"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span></a>
+</div>
+<div style="flex:1 1 320px;min-width:0;border:2px solid #1E5AA8;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:26px;line-height:1.5;font-weight:700"><span data-k="giftTitle">സമ്മാനം / പലചരക്ക് ഡെലിവറി</span></h3>
+<p style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:38px;line-height:1.35;font-weight:700;color:#1E5AA8">₹250 <span style="font-size:22px;color:#0B2A4A"><span data-k="svcCharge">സർവീസ് ചാർജ്</span></span></p>
+<p style="margin:0;color:#274560;flex:1"><span data-k="giftDesc">സാധനങ്ങളുടെ യഥാർത്ഥ ബിൽ + ₹250. 10 കി.മീ. വരെ, അതേ ദിവസം ഡെലിവറി.</span></p>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<a class="wa" href="https://wa.me/919847719839" data-track="pricing-gift-grocery"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span></a>
+<span style="background:#F6C56E;color:#0B2A4A;font-weight:600;font-size:16px;border-radius:999px;padding:6px 16px"><span data-k="sameDay">അതേ ദിവസം ഡെലിവറി</span></span>
+</div>
+</div>
+<div style="flex:1 1 320px;min-width:0;background:#0B2A4A;color:#fff;border:2px solid #0B2A4A;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:26px;line-height:1.5;font-weight:700;color:#fff"><span data-k="planTitle">പ്രതിമാസ കെയർ പ്ലാൻ</span></h3><p style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:38px;line-height:1.35;font-weight:700;color:#F6C56E">₹9,999 <span style="font-size:22px;color:#fff"><span data-k="planPer">/ മാസം</span></span></p><p style="margin:0;color:#DCE8F5"><span data-k="planDesc">ഞങ്ങളുടെ ആൾ വീട്ടിൽ ചെന്ന് അച്ഛനെയും അമ്മയെയും കണ്ട് വിവരം നിങ്ങളെ അറിയിക്കും.</span></p><ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;flex:1;color:#fff"><li style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C56E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:6px"><polyline points="20 6 9 17 4 12"/></svg><span data-k="planVisits">മാസത്തിൽ 4 സന്ദർശനങ്ങൾ</span></li><li style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6C56E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:6px"><polyline points="20 6 9 17 4 12"/></svg><span data-k="planEmergency">അടിയന്തര ഘട്ടങ്ങളിൽ ലഭ്യം</span></li></ul><a class="wa" href="https://wa.me/919847719839" data-track="pricing-monthly-plan" style="align-self:flex-start"><span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span></a></div>
+</div>
+<p style="margin:0;color:#274560;font-size:18px"><span data-k="prNote">മറ്റ് സേവനങ്ങൾക്കും 10 കി.മീ. കഴിഞ്ഞുള്ള ദൂരത്തിനും WhatsApp വഴി ചോദിക്കുക. </span><a href="#pricing" style="font-weight:700;margin-left:8px"><span data-k="prAll">എല്ലാ നിരക്കുകളും കാണുക</span></a></p>
+</div>
+</section>
+
+<!-- How it works -->
+<section id="how" style="background:#EAF3FC;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:48px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:40px;line-height:1.4;font-weight:700"><span data-k="howTitle">ഞങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു</span></h2>
+<ol style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:24px">
+<li style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:52px;height:52px;border-radius:50%;background:#1E5AA8;color:#fff;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">1</span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="s1">WhatsApp-ൽ സന്ദേശം അയയ്ക്കുക</span></h3>
+<p style="margin:0;color:#274560"><span data-k="s1d">എന്താണ് വേണ്ടതെന്ന് ഒരു മെസ്സേജിൽ പറയൂ.</span></p>
+</li>
+<li style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:52px;height:52px;border-radius:50%;background:#1E5AA8;color:#fff;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">2</span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="s2">വിശദാംശങ്ങൾ ഉറപ്പിക്കുക</span></h3>
+<p style="margin:0;color:#274560"><span data-k="s2d">സമയം, സ്ഥലം, നിരക്ക് — എല്ലാം തുടങ്ങും മുൻപ് വ്യക്തമാക്കും.</span></p>
+</li>
+<li style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:52px;height:52px;border-radius:50%;background:#1E5AA8;color:#fff;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">3</span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="s3">ഞങ്ങൾ സേവനം നൽകുന്നു</span></h3>
+<p style="margin:0;color:#274560"><span data-k="s3d">പറഞ്ഞ സമയത്ത് ഞങ്ങൾ അച്ഛന്റെയോ അമ്മയുടെയോ അടുത്തെത്തും.</span></p>
+</li>
+<li style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:52px;height:52px;border-radius:50%;background:#1E5AA8;color:#fff;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center">4</span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="s4">അപ്ഡേറ്റ് അറിയിക്കുന്നു</span></h3>
+<p style="margin:0;color:#274560"><span data-k="s4d">ഓരോ ഘട്ടവും നിങ്ങളെ WhatsApp-ൽ അറിയിക്കും.</span></p>
+</li>
+</ol>
+</div>
+</section>
+
+<!-- Why Oppamund -->
+<section id="about" style="background:#fff;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:48px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:40px;line-height:1.4;font-weight:700"><span data-k="whyTitle">എന്തുകൊണ്ട് ഒപ്പമുണ്ട്</span></h2>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:50%;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="w1">കരുതൽ</span></h3>
+<p style="margin:0;color:#274560"><span data-k="w1d">സ്വന്തം വീട്ടിലെ ഒരാളെപ്പോലെ, ക്ഷമയോടെ, ശ്രദ്ധയോടെ.</span></p>
+</div>
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:50%;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="transparent">സുതാര്യമായ നിരക്ക്</span></h3>
+<p style="margin:0;color:#274560"><span data-k="w2d">എന്ത് എത്ര എന്ന് തുടക്കത്തിലേ പറയും. ബില്ലുകൾ യഥാർത്ഥ തുകയ്ക്ക്.</span></p>
+</div>
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:50%;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="sameDay">അതേ ദിവസം ഡെലിവറി</span></h3>
+<p style="margin:0;color:#274560"><span data-k="why3d">സമ്മാനവും പലചരക്കും 10 കി.മീ. വരെ അന്നുതന്നെ എത്തും.</span></p>
+</div>
+<div style="flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:50%;background:#EAF3FC;color:#1E5AA8;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+<h3 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:22px;line-height:1.5;font-weight:700"><span data-k="informs">കുടുംബത്തെ അറിയിക്കുന്നു</span></h3>
+<p style="margin:0;color:#274560"><span data-k="w4d">ദൂരെയിരുന്നും നിങ്ങൾക്ക് എല്ലാം അറിയാം, ആശങ്കപ്പെടേണ്ട.</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#EAF3FC;padding:96px 0">
+<div style="max-width:880px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:40px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:40px;line-height:1.4;font-weight:700"><span data-k="faqTitle">സാധാരണ ചോദ്യങ്ങൾ</span></h2>
+<div style="display:flex;flex-direction:column;gap:14px">
+<details open style="background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:0 28px">
+<summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font-weight:600;font-size:19px"><span data-k="q1">ഞാൻ വിദേശത്താണ്. എങ്ങനെ ബുക്ക് ചെയ്യാം?</span><svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p style="margin:0 0 24px;color:#274560"><span data-k="a1">WhatsApp-ൽ ഒരു സന്ദേശം അയച്ചാൽ മതി. വിശദാംശങ്ങളും നിരക്കും അവിടെത്തന്നെ ഉറപ്പിക്കാം.</span></p>
+</details>
+<details style="background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:0 28px">
+<summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font-weight:600;font-size:19px"><span data-k="q2">കാർ ചാർജ് എത്രയാണ്?</span><svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p style="margin:0 0 24px;color:#274560"><span data-k="a2">കാർ ചാർജ് യഥാർത്ഥ തുകയാണ്, ₹1,200-ന് പുറമെ അധികമായി നൽകണം. തുക WhatsApp-ൽ മുൻകൂട്ടി ഉറപ്പിക്കും.</span></p>
+</details>
+<details style="background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:0 28px">
+<summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font-weight:600;font-size:19px"><span data-k="q3">സമ്മാനം, പലചരക്ക് ഡെലിവറിക്ക് എത്രയാകും?</span><svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p style="margin:0 0 24px;color:#274560"><span data-k="a3">സാധനങ്ങളുടെ യഥാർത്ഥ ബിൽ + ₹250 സർവീസ് ചാർജ്. 10 കി.മീ. വരെ, അതേ ദിവസം ഡെലിവറി.</span></p>
+</details>
+<details style="background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:0 28px">
+<summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font-weight:600;font-size:19px"><span data-k="q4">10 കി.മീ. കഴിഞ്ഞാൽ?</span><svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p style="margin:0 0 24px;color:#274560"><span data-k="a4">WhatsApp വഴി ചോദിക്കുക. ദൂരവും ആവശ്യവും അനുസരിച്ച് നിരക്ക് പറയും.</span></p>
+</details>
+<details style="background:#fff;border:1px solid #D6E4F3;border-radius:20px;padding:0 28px">
+<summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;font-weight:600;font-size:19px"><span data-k="q5">ഏതൊക്കെ സ്ഥലങ്ങളിൽ സേവനം ഉണ്ട്?</span><svg class="chev" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p style="margin:0 0 24px;color:#274560"><span data-k="a5">കോട്ടയത്തും സമീപ പ്രദേശങ്ങളിലും. [കൃത്യമായ സ്ഥലങ്ങൾ ചേർക്കുക]</span></p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- Final CTA -->
+<section id="contact" style="background:#0B2A4A;color:#fff;padding:96px 0">
+<div style="max-width:880px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
+<h2 style="margin:0;font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:42px;line-height:1.45;font-weight:700;color:#fff"><span data-k="ctaTitle">അച്ഛനും അമ്മയ്ക്കും ഒപ്പം ഞങ്ങളുണ്ടാകട്ടെ.</span></h2>
+<p style="margin:0;color:#DCE8F5;font-size:20px"><span data-k="ctaSub">ഒരു സന്ദേശം അയയ്ക്കൂ. ബാക്കി ഞങ്ങൾ നോക്കാം.</span></p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px">
+<a class="wa" href="https://wa.me/919847719839" data-track="cta-whatsapp">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+<span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span>
+</a>
+<a href="tel:+919847719839" data-track="cta-call" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;border:2px solid #fff;color:#fff;font-weight:700;font-size:18px;text-decoration:none">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
++91 98477 19839
+</a>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="ft" style="background:#071F38;color:#E3EEFA;padding:64px 0 120px">
+<div style="max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-wrap:wrap;gap:40px 64px">
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'DM Sans','Noto Sans Malayalam',system-ui,sans-serif;font-size:28px;font-weight:700;color:#fff;line-height:1.4">ഒപ്പമുണ്ട്</span>
+<span style="font-size:14px;color:#C9DAEE;letter-spacing:0.04em">Oppamund</span>
+<p style="margin:0;color:#E3EEFA"><span data-k="ftTag">ദൂരെയുള്ള മക്കൾക്ക് സമാധാനം, നാട്ടിലെ മാതാപിതാക്കൾക്ക് കൂട്ട്.</span></p>
+</div>
+<div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<span style="font-weight:700;color:#fff"><span data-k="ftLinks">വേഗം പോകാൻ</span></span>
+<a href="#services" style="padding:6px 0"><span data-k="navServices">സേവനങ്ങൾ</span></a>
+<a href="#pricing" style="padding:6px 0"><span data-k="navPricing">നിരക്കുകൾ</span></a>
+<a href="#how" style="padding:6px 0"><span data-k="navHow">എങ്ങനെ പ്രവർത്തിക്കുന്നു</span></a>
+<a href="#about" style="padding:6px 0"><span data-k="navAbout">ഞങ്ങളെക്കുറിച്ച്</span></a>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<span style="font-weight:700;color:#fff"><span data-k="navContact">ബന്ധപ്പെടുക</span></span>
+<a href="tel:+919847719839" style="padding:6px 0">+91 98477 19839</a>
+<span><span data-k="ftArea">സേവന മേഖല: കോട്ടയവും സമീപ പ്രദേശങ്ങളും</span></span>
+<span><span data-k="ftAddr">[വിലാസം ചേർക്കുക]</span></span>
+</div>
+</div>
+</footer>
+
+<!-- Sticky WhatsApp button -->
+<div style="position:sticky;bottom:0;height:0;display:flex;justify-content:flex-end;padding-right:28px;pointer-events:none">
+<a class="wa" href="https://wa.me/919847719839" data-track="floating-whatsapp" style="pointer-events:auto;transform:translateY(-84px);box-shadow:0 8px 24px rgba(11,42,74,0.25)">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+<span data-k="wa">WhatsApp-ൽ ചോദിക്കൂ</span>
+</a>
+</div>
+
+</div>
+
+<script>
+const D={ml:{"menuLabel": "മെനു", "alt5": "ഒപ്പമുണ്ട് ടീം അംഗങ്ങൾ വെളുത്ത കാറിന് മുന്നിൽ", "navAria": "പ്രധാന മെനു", "navServices": "സേവനങ്ങൾ", "navPricing": "നിരക്കുകൾ", "navHow": "എങ്ങനെ പ്രവർത്തിക്കുന്നു", "navAbout": "ഞങ്ങളെക്കുറിച്ച്", "navContact": "ബന്ധപ്പെടുക", "wa": "WhatsApp-ൽ ചോദിക്കൂ", "call": "വിളിക്കൂ", "heroL1": "നിങ്ങൾ ദൂരെയാണെങ്കിലും,", "heroL2": "ഞങ്ങൾ അവർക്കൊപ്പമുണ്ട്.", "heroSub": "കോട്ടയത്തുള്ള അച്ഛനും അമ്മയ്ക്കും ആശുപത്രി യാത്ര, മരുന്ന്, വീട്ടുസാധനങ്ങൾ — എല്ലാത്തിനും ഒരാൾ കൂടെ ഉണ്ടാകും.", "transparent": "സുതാര്യമായ നിരക്ക്", "sameDay": "അതേ ദിവസം ഡെലിവറി", "informs": "കുടുംബത്തെ അറിയിക്കുന്നു", "heroAlt": "വീടിന്റെ മുറ്റത്തുകൂടി അച്ഛന്റെ കൈ പിടിച്ച് നടക്കുന്ന മകൾ", "alt1": "ആശുപത്രി യാത്രയ്ക്ക് കാറിൽ കയറാൻ അമ്മയെ സഹായിക്കുന്ന ഒപ്പമുണ്ട് ജീവനക്കാരൻ", "alt2": "ആശുപത്രിയിൽ വീൽചെയറിലിരിക്കുന്ന അച്ഛന് ചായ നൽകുന്ന ജീവനക്കാരൻ", "alt3": "മരുന്നും ആഴ്ചത്തെ പിൽ ബോക്സും അമ്മയ്ക്ക് കൈമാറുന്നു", "alt4": "പലചരക്ക് സാധനങ്ങളുടെ സഞ്ചി വീട്ടുപടിക്കൽ അച്ഛനും അമ്മയ്ക്കും കൈമാറുന്നു", "videoSlot": "വീഡിയോ കോൾ ഫോട്ടോ", "emoTitle": "ദൂരെയാണെങ്കിലും, അച്ഛനും അമ്മയും തനിച്ചല്ല", "emoP1": "ഗൾഫിലോ വിദേശത്തോ മറ്റൊരു നഗരത്തിലോ ആയിരിക്കും നിങ്ങൾ. ആശുപത്രിയിൽ പോകേണ്ട ദിവസം അവരുടെ കൂടെ ആരുണ്ടാകും എന്ന ചിന്ത മനസ്സിൽ ഉണ്ടാകും.", "emoP2": "ആ ചിന്ത ഞങ്ങൾ ഏറ്റെടുക്കുന്നു. ഞങ്ങൾ കൂടെ പോകും, കൂടെ നിൽക്കും, എല്ലാം നിങ്ങളെ അപ്പപ്പോൾ അറിയിക്കും.", "svcTitle": "ഞങ്ങളുടെ സേവനങ്ങൾ", "svcSub": "ഓരോന്നിനും ഓരോ WhatsApp സന്ദേശം മതി.", "c1": "ആശുപത്രിയിലേക്ക് കൊണ്ടുപോകലും തിരികെ എത്തിക്കലും", "c1d": "വീട്ടിൽ നിന്ന് ആശുപത്രിയിലേക്ക്, തിരികെ വീട്ടിലേക്ക് — ശ്രദ്ധയോടെ.", "c2": "ആശുപത്രിയിൽ കൂടെ നിൽക്കൽ", "c2d": "രജിസ്ട്രേഷൻ, ക്യൂ, ഡോക്ടറെ കാണൽ, ബില്ല്, ടെസ്റ്റുകൾ — എല്ലാത്തിനും കൂടെ.", "c3": "മരുന്ന് സഹായം", "c3d": "കുറിപ്പടി അനുസരിച്ച് മരുന്ന് വാങ്ങി എത്തിക്കുന്നു, ക്രമത്തിൽ അടുക്കി വെക്കാനും സഹായിക്കുന്നു.", "why3d": "സമ്മാനവും പലചരക്കും 10 കി.മീ. വരെ അന്നുതന്നെ എത്തും.", "c4": "സമ്മാനവും പലചരക്കും", "c4d": "ദൂരെയുള്ള നിങ്ങൾ ഓർഡർ ചെയ്യൂ. ഞങ്ങൾ വാങ്ങി, അതേ ദിവസം അവർക്ക് എത്തിക്കും.", "c5d": "ഒരാൾ ദിവസം മുഴുവൻ കൂടെ: പിക്കപ്പ്, ആശുപത്രിയിൽ കൂടെ നിൽക്കൽ, മരുന്ന്, തിരികെ ഡ്രോപ്പ്.", "c5": "ഫുൾ ഡേ പാക്കേജ്", "prTitle": "വ്യക്തമായ നിരക്കുകൾ", "prSub": "ഒളിഞ്ഞിരിക്കുന്ന ചാർജുകൾ ഇല്ല. തുക മുൻകൂട്ടി WhatsApp-ൽ ഉറപ്പിക്കാം.", "carCharge": "+ കാർ ചാർജ്", "fullDesc": "കാർ ചാർജ് യഥാർത്ഥ തുകയാണ്, അധികമായി നൽകണം. തുക WhatsApp-ൽ മുൻകൂട്ടി ഉറപ്പിക്കും.", "giftTitle": "സമ്മാനം / പലചരക്ക് ഡെലിവറി", "svcCharge": "സർവീസ് ചാർജ്", "giftDesc": "സാധനങ്ങളുടെ യഥാർത്ഥ ബിൽ + ₹250. 10 കി.മീ. വരെ, അതേ ദിവസം ഡെലിവറി.", "prNote": "മറ്റ് സേവനങ്ങൾക്കും 10 കി.മീ. കഴിഞ്ഞുള്ള ദൂരത്തിനും WhatsApp വഴി ചോദിക്കുക. ", "prAll": "എല്ലാ നിരക്കുകളും കാണുക", "howTitle": "ഞങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നു", "s1": "WhatsApp-ൽ സന്ദേശം അയയ്ക്കുക", "s1d": "എന്താണ് വേണ്ടതെന്ന് ഒരു മെസ്സേജിൽ പറയൂ.", "s2": "വിശദാംശങ്ങൾ ഉറപ്പിക്കുക", "s2d": "സമയം, സ്ഥലം, നിരക്ക് — എല്ലാം തുടങ്ങും മുൻപ് വ്യക്തമാക്കും.", "s3": "ഞങ്ങൾ സേവനം നൽകുന്നു", "s3d": "പറഞ്ഞ സമയത്ത് ഞങ്ങൾ അച്ഛന്റെയോ അമ്മയുടെയോ അടുത്തെത്തും.", "s4": "അപ്ഡേറ്റ് അറിയിക്കുന്നു", "s4d": "ഓരോ ഘട്ടവും നിങ്ങളെ WhatsApp-ൽ അറിയിക്കും.", "whyTitle": "എന്തുകൊണ്ട് ഒപ്പമുണ്ട്", "w1": "കരുതൽ", "w1d": "സ്വന്തം വീട്ടിലെ ഒരാളെപ്പോലെ, ക്ഷമയോടെ, ശ്രദ്ധയോടെ.", "w2d": "എന്ത് എത്ര എന്ന് തുടക്കത്തിലേ പറയും. ബില്ലുകൾ യഥാർത്ഥ തുകയ്ക്ക്.", "w4d": "ദൂരെയിരുന്നും നിങ്ങൾക്ക് എല്ലാം അറിയാം, ആശങ്കപ്പെടേണ്ട.", "faqTitle": "സാധാരണ ചോദ്യങ്ങൾ", "q1": "ഞാൻ വിദേശത്താണ്. എങ്ങനെ ബുക്ക് ചെയ്യാം?", "a1": "WhatsApp-ൽ ഒരു സന്ദേശം അയച്ചാൽ മതി. വിശദാംശങ്ങളും നിരക്കും അവിടെത്തന്നെ ഉറപ്പിക്കാം.", "q2": "കാർ ചാർജ് എത്രയാണ്?", "a2": "കാർ ചാർജ് യഥാർത്ഥ തുകയാണ്, ₹1,200-ന് പുറമെ അധികമായി നൽകണം. തുക WhatsApp-ൽ മുൻകൂട്ടി ഉറപ്പിക്കും.", "q3": "സമ്മാനം, പലചരക്ക് ഡെലിവറിക്ക് എത്രയാകും?", "a3": "സാധനങ്ങളുടെ യഥാർത്ഥ ബിൽ + ₹250 സർവീസ് ചാർജ്. 10 കി.മീ. വരെ, അതേ ദിവസം ഡെലിവറി.", "q4": "10 കി.മീ. കഴിഞ്ഞാൽ?", "a4": "WhatsApp വഴി ചോദിക്കുക. ദൂരവും ആവശ്യവും അനുസരിച്ച് നിരക്ക് പറയും.", "q5": "ഏതൊക്കെ സ്ഥലങ്ങളിൽ സേവനം ഉണ്ട്?", "a5": "കോട്ടയത്തും സമീപ പ്രദേശങ്ങളിലും. [കൃത്യമായ സ്ഥലങ്ങൾ ചേർക്കുക]", "ctaTitle": "അച്ഛനും അമ്മയ്ക്കും ഒപ്പം ഞങ്ങളുണ്ടാകട്ടെ.", "ctaSub": "ഒരു സന്ദേശം അയയ്ക്കൂ. ബാക്കി ഞങ്ങൾ നോക്കാം.", "ftTag": "ദൂരെയുള്ള മക്കൾക്ക് സമാധാനം, നാട്ടിലെ മാതാപിതാക്കൾക്ക് കൂട്ട്.", "ftLinks": "വേഗം പോകാൻ", "ftArea": "സേവന മേഖല: കോട്ടയവും സമീപ പ്രദേശങ്ങളും", "ftAddr": "[വിലാസം ചേർക്കുക]", "w2": "സുതാര്യമായ നിരക്ക്", "planTitle": "പ്രതിമാസ കെയർ പ്ലാൻ", "planPer": "/ മാസം", "planDesc": "ഞങ്ങളുടെ ആൾ വീട്ടിൽ ചെന്ന് അച്ഛനെയും അമ്മയെയും കണ്ട് വിവരം നിങ്ങളെ അറിയിക്കും.", "planVisits": "മാസത്തിൽ 4 സന്ദർശനങ്ങൾ", "planEmergency": "അടിയന്തര ഘട്ടങ്ങളിൽ ലഭ്യം"},en:{"menuLabel": "Menu", "alt5": "Three Oppamund team members in front of a white car", "navAria": "Main menu", "navServices": "Services", "navPricing": "Pricing", "navHow": "How it works", "navAbout": "About", "navContact": "Contact", "wa": "Ask on WhatsApp", "call": "Call us", "heroL1": "Even if you are far away,", "heroL2": "we are right there with them.", "heroSub": "For your parents in Kottayam: hospital trips, medicines, groceries. Someone will be with them for all of it.", "transparent": "Transparent pricing", "sameDay": "Same-day delivery", "informs": "We keep the family informed", "heroAlt": "A daughter walking her father out of their home, holding his arm", "alt1": "An Oppamund staff member helping a mother into a car for a hospital trip", "alt2": "A staff member serving tea to a father in a wheelchair at the hospital", "alt3": "Handing medicines and a weekly pill box to a mother", "alt4": "Handing a bag of groceries to a couple at their doorstep", "videoSlot": "Video call photo", "emoTitle": "Far away, yet your parents are not alone", "emoP1": "You may be in the Gulf, abroad or in another city. On the day they must go to hospital, you wonder who will be with them.", "emoP2": "We take that worry on. We go with them, stay with them, and keep you informed at every step.", "svcTitle": "Our services", "svcSub": "One WhatsApp message is enough for each.", "c1": "Hospital pickup and drop", "c1d": "From home to hospital and back home, with care.", "c2": "Hospital standby and assistance", "c2d": "Registration, queues, doctor visits, billing, tests. We stay with them through it all.", "c3": "Medicine assistance", "c3d": "We buy medicines against the prescription, deliver them, and help organise them.", "why3d": "Gifts and groceries reach them the same day, up to 10 km.", "c4": "Gifts and groceries", "c4d": "Order from far away. We buy and deliver to them the same day.", "c5d": "One person with them all day: pickup, hospital standby, medicines and drop.", "c5": "Full-day package", "prTitle": "Clear pricing", "prSub": "No hidden charges. We confirm the amount on WhatsApp beforehand.", "carCharge": "+ car charges", "fullDesc": "Car charges are the actual cost and paid extra. We confirm the amount on WhatsApp beforehand.", "giftTitle": "Gift / grocery delivery", "svcCharge": "service charge", "giftDesc": "The actual bill of the items + ₹250. Up to 10 km, same-day delivery.", "prNote": "For other services and for distances beyond 10 km, ask us on WhatsApp. ", "prAll": "See all pricing", "howTitle": "How we work", "s1": "Send a WhatsApp message", "s1d": "Tell us what you need in one message.", "s2": "Confirm the details", "s2d": "Time, place, price: all made clear before we start.", "s3": "We provide the service", "s3d": "We reach your father or mother at the time we agreed.", "s4": "We keep you updated", "s4d": "We update you on WhatsApp at every step.", "whyTitle": "Why Oppamund", "w1": "Care", "w1d": "Like one of your own family: patient and attentive.", "w2d": "We tell you the cost upfront. Bills are charged at actual cost.", "w4d": "You know everything even from far away. No need to worry.", "faqTitle": "Common questions", "q1": "I live abroad. How do I book?", "a1": "Just send us a WhatsApp message. We confirm details and price right there.", "q2": "How much are the car charges?", "a2": "Car charges are the actual cost, paid in addition to ₹1,200. We confirm the amount on WhatsApp beforehand.", "q3": "What does gift or grocery delivery cost?", "a3": "The actual bill of the items + ₹250 service charge. Up to 10 km, same-day delivery.", "q4": "What about beyond 10 km?", "a4": "Ask us on WhatsApp. We will quote based on distance and need.", "q5": "Which areas do you serve?", "a5": "Kottayam and nearby areas. [Add exact areas]", "ctaTitle": "Let us be with your parents.", "ctaSub": "Send one message. We'll take care of the rest.", "ftTag": "Peace of mind for children far away, companionship for parents back home.", "ftLinks": "Quick links", "ftArea": "Service area: Kottayam and nearby", "ftAddr": "[Add address]", "w2": "Transparent pricing", "planTitle": "Monthly care plan", "planPer": "/ month", "planDesc": "Our person visits your parents at home, checks on them and updates you.", "planVisits": "4 visits every month", "planEmergency": "Available for emergencies"}};
+function setLang(l){
+  const d=D[l];
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-k]').forEach(e=>{e.textContent=d[e.dataset.k]});
+  document.querySelectorAll('*').forEach(e=>{for(const n of e.getAttributeNames()){if(n.indexOf('data-k-')===0){e.setAttribute(n.slice(7),d[e.getAttribute(n)])}}});
+  document.querySelectorAll('.lb').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+  document.title=l==='ml'?'ഒപ്പമുണ്ട് - Oppamund':'Oppamund - Elderly care in Kottayam';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lb').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+const mb=document.getElementById('menuBtn'),mp=document.getElementById('menuPanel');
+function menu(o){mp.hidden=!o;mb.setAttribute('aria-expanded',String(o));document.getElementById('icOpen').style.display=o?'none':'';document.getElementById('icClose').style.display=o?'':'none'}
+mb.addEventListener('click',()=>menu(mp.hidden));
+mp.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+let l0='ml';try{l0=localStorage.getItem('lang')||'ml'}catch(e){}
+if(l0==='en')setLang('en');
+</script>
+</body>
+</html>
